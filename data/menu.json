@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Greek Salad",
+      "price": 9.3,
+      "summary": "Feta, olives, cucumber"
+    },
+    {
+      "id": 2,
+      "title": "Bruschetta",
+      "price": 6.5,
+      "summary": "Grilled bread with tomatoes"
+    },
+    {
+      "id": 3,
+      "title": "Lemon Dessert",
+      "price": 5.4,
+      "summary": "Fresh lemon curd tart"
+    },
+    {
+      "id": 4,
+      "title": "Pasta Primavera",
+      "price": 11.0,
+      "summary": "Seasonal vegetables, light sauce"
+    },
+    {
+      "id": 5,
+      "title": "Iced Tea",
+      "price": 3.0,
+      "summary": "Brewed black tea over ice"
+    }
+  ]
+}
